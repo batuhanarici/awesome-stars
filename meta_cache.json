@@ -894,5 +894,9 @@
   "alztrk/opentaskbar": {
     "tr": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
     "tools": []
+  },
+  "shadcn-ui/lint": {
+    "tr": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
+    "tools": []
   }
 }
