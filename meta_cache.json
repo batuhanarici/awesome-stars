@@ -898,5 +898,9 @@
   "shadcn-ui/lint": {
     "tr": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
     "tools": []
+  },
+  "hieunc229/mailflare": {
+    "tr": "Email for professionals and teams",
+    "tools": []
   }
 }
