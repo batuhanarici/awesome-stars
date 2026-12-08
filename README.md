@@ -1,7 +1,7 @@
 # ⭐ awesome-stars
 
 > **batuhanarici** tarafından yıldızlanan GitHub repoları — kategorilere göre otomatik düzenlenmiş
-> 🕐 Son güncelleme: **07 December 2026** &nbsp;|&nbsp; 📦 Toplam: **212 repo** &nbsp;|&nbsp; 🗂️ Kategori: **10**
+> 🕐 Son güncelleme: **08 December 2026** &nbsp;|&nbsp; 📦 Toplam: **213 repo** &nbsp;|&nbsp; 🗂️ Kategori: **10**
 
 ## İçindekiler
 
@@ -14,7 +14,7 @@
 - [🖥️ macOS & Desktop Apps](#) — 16 repo
 - [⚙️ Yazılım Geliştirme & Güvenlik](#) — 6 repo
 - [🇹🇷 Türkçe Projeler](#) — 8 repo
-- [🗂️ Diğer](#) — 40 repo
+- [🗂️ Diğer](#) — 41 repo
 
 ---
 
@@ -296,6 +296,7 @@
 | [run-llama/liteparse](https://github.com/run-llama/liteparse) | A fast, helpful, and open-source document parser | `Rust` | — |
 | [selmakcby/ajan-ofisi](https://github.com/selmakcby/ajan-ofisi) | 3D kedi ofisi: Claude Code ajanlarını tek ekranda izle. İş gelince uyanır, boşta 0 token. | `HTML` | — |
 | [shadcn-labs/pdfcn](https://github.com/shadcn-labs/pdfcn) | Beautiful pdf components, built on Takumi and Forme. 100% Free, Zero config, one command setup. | `TypeScript` | — |
+| [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. | `N/A` | — |
 | [yetone/cumora](https://github.com/yetone/cumora) | Where agent teams gather. Cross-platform team chat where AI agents are first-class teammates — with cloud or bring-your-own (Claude Code / Codex) brains. | `TypeScript` | — |
 
 ---

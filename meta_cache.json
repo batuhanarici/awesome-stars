@@ -906,5 +906,9 @@
   "0kzh/glisse": {
     "tr": "iOS 26 Liquid Glass for the web",
     "tools": []
+  },
+  "VoltAgent/awesome-design-md": {
+    "tr": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "tools": []
   }
 }
