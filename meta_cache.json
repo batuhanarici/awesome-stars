@@ -910,5 +910,9 @@
   "VoltAgent/awesome-design-md": {
     "tr": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
     "tools": []
+  },
+  "VoltAgent/claude-code-skills": {
+    "tr": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    "tools": []
   }
 }
