@@ -914,5 +914,9 @@
   "VoltAgent/claude-code-skills": {
     "tr": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
     "tools": []
+  },
+  "coworkinc/mailflare": {
+    "tr": "Email and Workspace, open-source for Professionals and Teams",
+    "tools": []
   }
 }
