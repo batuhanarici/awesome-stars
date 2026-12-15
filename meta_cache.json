@@ -918,5 +918,9 @@
   "coworkinc/mailflare": {
     "tr": "Email and Workspace, open-source for Professionals and Teams",
     "tools": []
+  },
+  "KnowifyLab/Understand-Anything": {
+    "tr": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "tools": []
   }
 }
