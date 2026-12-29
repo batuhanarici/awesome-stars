@@ -930,5 +930,9 @@
   "sliday/genealogy-research": {
     "tr": "Claude Code skill for systematic genealogy research using GPS methodology. Obsidian vault management, 80+ databases across 15+ countries, handwritten document analysis.",
     "tools": []
+  },
+  "OpenCut-app/editor": {
+    "tr": "The open-source CapCut alternative",
+    "tools": []
   }
 }
